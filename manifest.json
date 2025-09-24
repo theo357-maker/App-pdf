@@ -1,0 +1,24 @@
+{
+  "name": "Générateur Rapports Répétition ENA Sud-Est",
+  "short_name": "Rapports ENA",
+  "description": "Application de génération de rapports de répétition - Version 3.0.0",
+  "version": "3.0.0",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a2a6c",
+  "theme_color": "#2c3e50",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["productivity", "utilities"]
+}
